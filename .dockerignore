@@ -1,0 +1,9 @@
+node_modules
+.npm-cache
+.env
+.git
+frontend/node_modules
+frontend/dist
+backend/node_modules
+backend/public
+npm-debug.log*
